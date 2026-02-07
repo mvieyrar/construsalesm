@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ConstrusalesM.Pages.VendedorCreatePage"
+             Title="VendedorCreatePage">
+    <ScrollView>
+        <VerticalStackLayout>
+            <Image
+                Source="construsales.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="ConstruSales M" />
+
+            <Label
+                Text="ConstruSales"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+                Text="Vendedor"
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2"
+                SemanticProperties.Description="Vendedor" />
+
+            <Label Text="Nombre" />
+            <Entry
+                x:Name="EntryNombre"
+                Placeholder="Nombre" />
+
+            <Label Text="Paterno" />
+            <Entry
+                x:Name="EntryPaterno"
+                Placeholder="Paterno" />
+
+            <Label Text="Materno" />
+            <Entry
+                x:Name="EntryMaterno"
+                Placeholder="Materno" />
+
+            <Label Text="Rol" />
+            <Picker
+                x:Name="PickerRol"
+                Title="Selecciona un rol">
+                <Picker.Items>
+                    <x:String>Vendedor</x:String>
+                    <x:String>Supervisor</x:String>
+                </Picker.Items>
+            </Picker>
+ 
+            <Label Text="Clave Empleado" />
+            <Entry
+                x:Name="EntryEmpleado"
+                Placeholder="Empleado"
+                Keyboard="Numeric" />
+
+            <Label Text="Clave Agente" />
+            <Entry
+                x:Name="EntryAgente"
+                Placeholder="Agente"
+               />
+
+            <Label Text="Objetivo" />
+            <Entry
+                x:Name="EntryObjetivo"
+                Placeholder="Objetivo"
+                Keyboard="Numeric"
+                />
+
+            <Label Text="Status" />
+            <Switch
+                x:Name="SwitchStatus"
+                IsToggled="True" />
+
+            <Button
+                x:Name="ButtonGuardar"
+                Text="Guardar"
+                Clicked="ButtonGuardar_Clicked"
+                HorizontalOptions="Fill" />
+
+            <ActivityIndicator
+                x:Name="ActivityIndicatorControl"
+                IsRunning="False"
+                Color="DarkOrange"
+                IsVisible="True"
+                HorizontalOptions="Center"
+                VerticalOptions="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

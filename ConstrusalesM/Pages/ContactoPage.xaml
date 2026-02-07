@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ConstrusalesM.Pages.ContactoPage"
+             Title="ContactoPage">
+    <VerticalStackLayout>
+        <Image
+         Source="construsales.png"
+         HeightRequest="185"
+         Aspect="AspectFit"
+         SemanticProperties.Description="ConstruSales M" />
+
+        <Label
+         Text="ConstruSales"
+         Style="{StaticResource Headline}"
+         SemanticProperties.HeadingLevel="Level1" />
+
+        <Label
+         Text="Contacto"
+         Style="{StaticResource SubHeadline}"
+         SemanticProperties.HeadingLevel="Level2"
+         SemanticProperties.Description="Empresa" />
+
+        <ActivityIndicator
+         x:Name="ActivityIndicatorControl"
+         IsRunning="False"
+         Color="DarkOrange"
+         IsVisible="True"
+         HorizontalOptions="Center"
+         VerticalOptions="Center" />
+
+        <CollectionView x:Name="ContactoCollectionView">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border Padding="10" Margin="5" BackgroundColor="LightGray">
+                        <StackLayout>
+                            <Label Text="{Binding con_nombre}"/>
+                            <Label Text="{Binding con_empresa}" />
+                        </StackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>

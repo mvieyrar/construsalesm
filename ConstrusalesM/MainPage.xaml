@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ConstrusalesM.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="construsales.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="ConstruSales M" />
+
+            <Label
+                Text="ConstruSales"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+                Text="Bienvenido a ConstruSales Mobile"
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2"
+                SemanticProperties.Description="Bienvenido a ConstruSales Mobile" />
+
+            <Label Text="Usuario o correo" />
+
+            <Entry
+                x:Name="EntryUsuario"
+                Placeholder="Usuario o correo" />
+
+            <Label Text="Contrasena" />
+
+            <Entry
+                x:Name="EntryContrasena"
+                Placeholder="Contrasena" IsPassword="True" />
+
+            <Button                
+                Text="Iniciar sesión"
+                Clicked="Button_Clicked"
+                HorizontalOptions="Fill" />
+
+            <ActivityIndicator
+                x:Name="ActivityIndicatorControl"
+                IsRunning="False"
+                Color="DarkOrange"
+                IsVisible="True"
+                HorizontalOptions="Center"
+                VerticalOptions="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

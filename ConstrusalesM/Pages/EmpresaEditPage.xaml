@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ConstrusalesM.Pages.EmpresaEditPage"
+             Title="EmpresaEditPage">
+    <ScrollView>
+        <VerticalStackLayout>
+            <Image
+                Source="construsales.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="ConstruSales M" />
+
+            <Label
+                Text="ConstruSales"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+                Text="Empresa"
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2"
+                SemanticProperties.Description="Empresa" />
+
+
+            <ActivityIndicator
+                x:Name="ActivityIndicatorControl"
+                IsRunning="False"
+                Color="DarkOrange"
+                IsVisible="True"
+                HorizontalOptions="Center"
+                VerticalOptions="Center" />
+
+            <Label Text="Nombre" />
+            <Entry
+                x:Name="EntryNombre"
+                Text="{Binding emp_nombre}"                
+                Placeholder="Nombre" />
+
+            <Label Text="Tipo" />
+            <Entry
+                x:Name="EntryTipo"
+                Text ="{Binding emp_tipo}"                
+                Placeholder="Tipo" />
+
+            <Label Text="Pais" />
+            <Entry
+                x:Name="EntryPais"
+                Text="{Binding emp_pais}"                
+                Placeholder="Pais" />
+
+            <Label Text="CP" />
+            <Entry
+                x:Name="EntryCP"
+                Text="{Binding emp_cp}"                
+                Placeholder="CP" 
+                Keyboard="Numeric"
+                />
+
+            <Label Text="Poblacion" />
+            <Entry
+                x:Name="EntryPoblacion"
+                Text="{Binding emp_poblacion}"                
+                Placeholder="Poblacion"
+                />
+
+            <Label Text="Provincia" />
+            <Entry
+                x:Name="EntryProvincia"
+                Text="{Binding emp_provincia}"                
+                Placeholder="Provincia"
+                />
+
+            <Label Text="Direccion" />
+            <Entry
+                x:Name="EntryDireccion"
+                Text="{Binding emp_direccion}"                
+                Placeholder="Direccion"
+                />
+
+            <Label Text="Telefono" />
+            <Entry
+                x:Name="EntryTelefono"
+                Text="{Binding emp_telefono}"                
+                Placeholder="Telefono"
+                Keyboard="Telephone"
+                />
+
+            <Label Text="Observaciones" />
+            <Entry
+                x:Name="EntryObservaciones"
+                Text="{Binding emp_observaciones}"                
+                Placeholder="Observaciones"
+                />
+
+            <Label Text="Clasificacion" />
+            <Picker
+                x:Name="PickerClasificacion"
+                SelectedItem="{Binding emp_clasificacioncla_id}"
+                Title="Selecciona una clasificacion">
+                <Picker.Items>
+                    <x:String>1</x:String>
+                    <x:String>2</x:String>
+                    <x:String>3</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Latitud" />
+            <Entry
+                x:Name="EntryLatitud"
+                Text="{Binding emp_latitud}"                
+                Placeholder="Latitud"
+                />
+
+            <Label Text="Longitud" />
+            <Entry
+                x:Name="EntryLongitud"
+                Text="{Binding emp_longitud}"                
+                Placeholder="Longitud"
+                />
+
+            <Label Text="Fecha" />
+            <DatePicker
+                x:Name="DatePickerFechaCreacion"
+                Date="{Binding emp_fecha_creacion, Mode=TwoWay}"                
+                />
+
+            <Label Text="Status" />
+            <Switch
+                x:Name="SwitchStatus"                
+                IsToggled="{Binding emp_estatus}"                
+                />
+
+            <Button
+                x:Name="ButtonGuardar"
+                Text="Guardar"
+                Clicked="ButtonGuardar_Clicked"
+                HorizontalOptions="Fill" />
+
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

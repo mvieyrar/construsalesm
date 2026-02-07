@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ConstrusalesM.Pages.NoticiaPage"
+             Title="NoticiaPage">
+    <ScrollView>
+        <VerticalStackLayout>
+            <Image
+            Source="construsales.png"
+            HeightRequest="185"
+            Aspect="AspectFit"
+            SemanticProperties.Description="ConstruSales M" />
+
+            <Label
+            Text="ConstruSales"
+            Style="{StaticResource Headline}"
+            SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+            Text="Noticias"
+            Style="{StaticResource SubHeadline}"
+            SemanticProperties.HeadingLevel="Level2"
+            SemanticProperties.Description="Noticias" />
+
+            <Label 
+            x:Name="LabelNoticia"
+            Text="" />
+
+            <ActivityIndicator
+            x:Name="ActivityIndicatorControl"
+            IsRunning="False"
+            Color="DarkOrange"
+            IsVisible="True"
+            HorizontalOptions="Center"
+            VerticalOptions="Center" />
+
+            <WebView
+            x:Name="WebViewNoticia"
+            HeightRequest="600" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

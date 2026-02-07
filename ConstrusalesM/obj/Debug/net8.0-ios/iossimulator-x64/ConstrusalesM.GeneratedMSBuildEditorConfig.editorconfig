@@ -1,0 +1,109 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net8.0-ios
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ConstrusalesM
+build_property.ProjectDir = C:\Users\aleviemk\source\repos\ConstrusalesM\ConstrusalesM\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/aleviemk/source/repos/ConstrusalesM/ConstrusalesM/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ConstrusalesM.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/aleviemk/source/repos/ConstrusalesM/ConstrusalesM/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ConstrusalesM.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/aleviemk/source/repos/ConstrusalesM/ConstrusalesM/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ConstrusalesM.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/aleviemk/source/repos/ConstrusalesM/ConstrusalesM/Pages/ContactoPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ConstrusalesM.Pages.ContactoPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\ContactoPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\ContactoPage.xaml
+
+[C:/Users/aleviemk/source/repos/ConstrusalesM/ConstrusalesM/Pages/EmpresaCreatePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ConstrusalesM.Pages.EmpresaCreatePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\EmpresaCreatePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\EmpresaCreatePage.xaml
+
+[C:/Users/aleviemk/source/repos/ConstrusalesM/ConstrusalesM/Pages/EmpresaDetailPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ConstrusalesM.Pages.EmpresaDetailPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\EmpresaDetailPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\EmpresaDetailPage.xaml
+
+[C:/Users/aleviemk/source/repos/ConstrusalesM/ConstrusalesM/Pages/EmpresaEditPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ConstrusalesM.Pages.EmpresaEditPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\EmpresaEditPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\EmpresaEditPage.xaml
+
+[C:/Users/aleviemk/source/repos/ConstrusalesM/ConstrusalesM/Pages/EmpresaPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ConstrusalesM.Pages.EmpresaPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\EmpresaPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\EmpresaPage.xaml
+
+[C:/Users/aleviemk/source/repos/ConstrusalesM/ConstrusalesM/Pages/NoticiaPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ConstrusalesM.Pages.NoticiaPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\NoticiaPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\NoticiaPage.xaml
+
+[C:/Users/aleviemk/source/repos/ConstrusalesM/ConstrusalesM/Pages/VendedorCreatePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ConstrusalesM.Pages.VendedorCreatePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\VendedorCreatePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\VendedorCreatePage.xaml
+
+[C:/Users/aleviemk/source/repos/ConstrusalesM/ConstrusalesM/Pages/VendedorDetailPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ConstrusalesM.Pages.VendedorDetailPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\VendedorDetailPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\VendedorDetailPage.xaml
+
+[C:/Users/aleviemk/source/repos/ConstrusalesM/ConstrusalesM/Pages/VendedorEditPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ConstrusalesM.Pages.VendedorEditPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\VendedorEditPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\VendedorEditPage.xaml
+
+[C:/Users/aleviemk/source/repos/ConstrusalesM/ConstrusalesM/Pages/VendedorPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ConstrusalesM.Pages.VendedorPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\VendedorPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\VendedorPage.xaml
+
+[C:/Users/aleviemk/source/repos/ConstrusalesM/ConstrusalesM/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ConstrusalesM.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/aleviemk/source/repos/ConstrusalesM/ConstrusalesM/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ConstrusalesM.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml

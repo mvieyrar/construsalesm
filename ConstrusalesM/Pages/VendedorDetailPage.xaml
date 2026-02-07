@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ConstrusalesM.Pages.VendedorDetailPage"
+             Title="VendedorDetailPage">
+    <ScrollView>
+        <VerticalStackLayout>
+            <Image
+                Source="construsales.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="ConstruSales M" />
+
+            <Label
+                Text="ConstruSales"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+                Text="Vendedor"
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2"
+                SemanticProperties.Description="Vendedor" />
+            <HorizontalStackLayout>
+                <Button
+                    x:Name="ButtonEditar"
+                    Text="Editar"
+                    Clicked="ButtonEditar_Clicked"
+                    HorizontalOptions="End" />
+
+                <Button
+                    x:Name="ButtonEliminar"
+                    Text="Eliminar"
+                    Clicked="ButtonEliminar_Clicked"
+                    HorizontalOptions="End" />
+            </HorizontalStackLayout>
+
+            <ActivityIndicator
+                x:Name="ActivityIndicatorControl"
+                IsRunning="False"
+                Color="DarkOrange"
+                IsVisible="True"
+                HorizontalOptions="Center"
+                VerticalOptions="Center" />
+
+            <Label Text="Nombre" />
+            <Entry x:Name="EntryNombre" Text="{Binding ven_nombre}" IsReadOnly="True"/>
+
+            <Label Text="Paterno" />
+            <Entry x:Name="EntryPaterno" Text="{Binding ven_paterno}" IsReadOnly="True"/>
+
+            <Label Text="Materno" />
+            <Entry x:Name="EntryMaterno" Text="{Binding ven_materno}" IsReadOnly="True"/>
+
+            <Label Text="Rol" />
+            <Picker
+                x:Name="PickerRol"
+                Title="Selecciona un rol"
+                SelectedItem="{Binding ven_rol}"    >
+                <Picker.Items>
+                    <x:String>Vendedor</x:String>
+                    <x:String>Supervisor</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Clave Empleado" />
+            <Entry
+                x:Name="EntryEmpleado"
+                Placeholder="Empleado"
+                Text="{Binding ven_clave_empleado}"
+                IsReadOnly="True"
+                Keyboard="Numeric" />
+
+            <Label Text="Clave Agente" />
+            <Entry
+                x:Name="EntryAgente"
+                Placeholder="Agente"
+                Text="{Binding ven_clave_agente}"
+                IsReadOnly="True"
+               />
+
+            <Label Text="Objetivo" />
+            <Entry
+                x:Name="EntryObjetivo"
+                Placeholder="Objetivo"
+                Keyboard="Numeric"
+                Text="{Binding ven_objetivo}"
+                IsReadOnly="True"
+                />
+
+            <Label Text="Status" />
+            <Switch
+                x:Name="SwitchStatus"
+                IsToggled="{Binding ven_estatus}" IsEnabled="False" />
+
+            
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

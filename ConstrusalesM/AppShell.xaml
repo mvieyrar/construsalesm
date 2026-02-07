@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="ConstrusalesM.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:ConstrusalesM"
+    xmlns:pages="clr-namespace:ConstrusalesM.Pages"
+    Shell.FlyoutBehavior="Flyout"
+    Title="ConstrusalesM">
+
+    <FlyoutItem Title="Home" FlyoutIcon="casa.png">
+        <ShellContent            
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Route="MainPage" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Vendedor" FlyoutIcon="vendedor.png">
+        <ShellContent
+            Title="Vendedor"
+            ContentTemplate="{DataTemplate pages:VendedorPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Empresa" FlyoutIcon="empresa.png">
+        <ShellContent
+        Title="Empresa"
+        ContentTemplate="{DataTemplate pages:EmpresaPage}" />
+    </FlyoutItem>
+    <!--
+    <FlyoutItem Title="Contacto" FlyoutIcon="contacto.png">
+        <ShellContent
+            Title="Contacto"
+            ContentTemplate="{DataTemplate pages:ContactoPage}" />
+    </FlyoutItem>
+    -->
+    <FlyoutItem Title="Noticias" FlyoutIcon="noticia.png">
+        <ShellContent
+        Title="Noticias"
+        ContentTemplate="{DataTemplate pages:NoticiaPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Salir" FlyoutIcon="salir.png">
+        <ShellContent
+        Title="Salir"
+        ContentTemplate="{DataTemplate local:MainPage}" />
+    </FlyoutItem>
+
+</Shell>

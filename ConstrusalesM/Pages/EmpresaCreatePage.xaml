@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ConstrusalesM.Pages.EmpresaCreatePage"
+             Title="EmpresaCreatePage">
+    <ScrollView>
+        <VerticalStackLayout>
+            <Image
+            Source="construsales.png"
+            HeightRequest="185"
+            Aspect="AspectFit"
+            SemanticProperties.Description="ConstruSales M" />
+
+            <Label
+            Text="ConstruSales"
+            Style="{StaticResource Headline}"
+            SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+            Text="Empresa"
+            Style="{StaticResource SubHeadline}"
+            SemanticProperties.HeadingLevel="Level2"
+            SemanticProperties.Description="Empresa" />
+
+            <Label Text="Nombre" />
+            <Entry
+                x:Name="EntryNombre"
+                Placeholder="Nombre" />
+
+            <Label Text="Tipo" />
+            <Entry
+                x:Name="EntryTipo"
+                Placeholder="Tipo" />
+
+            <Label Text="Pais" />
+            <Entry
+                x:Name="EntryPais"
+                Placeholder="Pais" />
+
+            <Label Text="CP" />
+            <Entry
+                x:Name="EntryCP"
+                Placeholder="CP" 
+                Keyboard="Numeric"
+                />
+
+            <Label Text="Poblacion" />
+            <Entry
+                x:Name="EntryPoblacion"
+                Placeholder="Poblacion"
+                />
+
+            <Label Text="Provincia" />
+            <Entry
+                x:Name="EntryProvincia"
+                Placeholder="Provincia"
+                />
+
+            <Label Text="Direccion" />
+            <Entry
+                x:Name="EntryDireccion"
+                Placeholder="Direccion"
+                />
+
+            <Label Text="Telefono" />
+            <Entry
+                x:Name="EntryTelefono"
+                Placeholder="Telefono"
+                Keyboard="Telephone"
+                />
+
+            <Label Text="Observaciones" />
+            <Entry
+                x:Name="EntryObservaciones"
+                Placeholder="Observaciones"
+                />
+
+            <Label Text="Clasificacion" />
+            <Picker
+                x:Name="PickerClasificacion"                
+                Title="Selecciona una clasificacion">
+                <Picker.Items>
+                    <x:String>1</x:String>
+                    <x:String>2</x:String>
+                    <x:String>3</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Latitud" />
+            <Entry
+                x:Name="EntryLatitud"
+                Placeholder="Latitud"
+                />
+
+            <Label Text="Longitud" />
+            <Entry
+                x:Name="EntryLongitud"
+                Placeholder="Longitud"
+                />
+
+            <Label Text="Fecha" />
+            <DatePicker
+                x:Name="DatePickerFechaCreacion"
+                Date="{Binding emp_fecha_creacion, Mode=TwoWay}"
+                />
+
+            <Label Text="Status" />
+            <Switch
+                x:Name="SwitchStatus"
+                IsToggled="True" />
+
+            <Button
+            x:Name="ButtonGuardar"
+            Text="Guardar"
+            Clicked="ButtonGuardar_Clicked"
+            HorizontalOptions="Fill" />
+
+            <ActivityIndicator
+            x:Name="ActivityIndicatorControl"
+            IsRunning="False"
+            Color="DarkOrange"
+            IsVisible="True"
+            HorizontalOptions="Center"
+            VerticalOptions="Center" />
+
+            
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
