@@ -4,9 +4,9 @@ namespace ConstrusalesM.Pages;
 
 public partial class VendedorEditPage : ContentPage
 {
-	VendedorService _vendedorService;
+	IVendedorService _vendedorService;
 
-	public VendedorEditPage(VendedorService vendedorService)
+	public VendedorEditPage(IVendedorService vendedorService)
 	{
 		InitializeComponent();
 		_vendedorService = vendedorService;
@@ -19,9 +19,10 @@ public partial class VendedorEditPage : ContentPage
 			ActivityIndicatorControl.IsRunning = true;
             await _vendedorService.UpdateVendedorAsync(vendedor);
 			await DisplayAlert("Actualizar Vendedor", "Vendedor actualizado exitosamente.", "OK");
-			//await Navigation.PopAsync();
+            //await Navigation.PopAsync();
             // Navegar de regreso a VendedorPage
-            await Navigation.PushAsync(new VendedorPage(_vendedorService));
+            //await Navigation.PushAsync(new VendedorPage(_vendedorService));
+            await Navigation.PushAsync(new VendedorPage());
             ActivityIndicatorControl.IsRunning = false;
         }
     }

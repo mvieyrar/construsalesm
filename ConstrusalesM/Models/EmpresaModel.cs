@@ -34,6 +34,8 @@ namespace ConstrusalesM.Models
 
         public int? emp_clasificacioncla_id { get; set; }
 
+        public string? emp_web { get; set; }
+
         public double emp_latitud { get; set; }
 
         public double emp_longitud { get; set; }

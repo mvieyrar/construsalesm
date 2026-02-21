@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace ConstrusalesM.Services
 {
-    public class EmpresaService
+    public class EmpresaService : IEmpresaService
     {
         private readonly SQLiteAsyncConnection _database;
         public EmpresaService(string dbPath)

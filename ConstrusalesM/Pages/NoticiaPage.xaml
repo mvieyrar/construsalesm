@@ -2,7 +2,7 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="ConstrusalesM.Pages.NoticiaPage"
-             Title="NoticiaPage">
+             Title="Noticias">
     <ScrollView>
         <VerticalStackLayout>
             <Image
@@ -17,14 +17,16 @@
             SemanticProperties.HeadingLevel="Level1" />
 
             <Label
-            Text="Noticias"
+            Text="Consultar Noticias"
             Style="{StaticResource SubHeadline}"
             SemanticProperties.HeadingLevel="Level2"
             SemanticProperties.Description="Noticias" />
 
-            <Label 
-            x:Name="LabelNoticia"
-            Text="" />
+            <Button
+            x:Name="ButtonCargar"
+            Text="Recargar noticias"
+            Clicked="ButtonCargar_Clicked"
+            HorizontalOptions="Start" />
 
             <ActivityIndicator
             x:Name="ActivityIndicatorControl"

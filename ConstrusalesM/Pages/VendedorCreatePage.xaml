@@ -2,7 +2,7 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="ConstrusalesM.Pages.VendedorCreatePage"
-             Title="VendedorCreatePage">
+             Title="Vendedor">
     <ScrollView>
         <VerticalStackLayout>
             <Image
@@ -17,7 +17,7 @@
                 SemanticProperties.HeadingLevel="Level1" />
 
             <Label
-                Text="Vendedor"
+                Text="Crear Vendedor"
                 Style="{StaticResource SubHeadline}"
                 SemanticProperties.HeadingLevel="Level2"
                 SemanticProperties.Description="Vendedor" />
@@ -36,6 +36,17 @@
             <Entry
                 x:Name="EntryMaterno"
                 Placeholder="Materno" />
+
+            <Picker
+            x:Name="PickerSucursal"
+            Title="Selecciona una sucursal">
+                <Picker.Items>
+                    <x:String>1</x:String>
+                    <x:String>2</x:String>
+                    <x:String>3</x:String>
+                    <x:String>4</x:String>
+                </Picker.Items>
+            </Picker>
 
             <Label Text="Rol" />
             <Picker

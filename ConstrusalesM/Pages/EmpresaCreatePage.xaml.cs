@@ -5,8 +5,8 @@ namespace ConstrusalesM.Pages;
 
 public partial class EmpresaCreatePage : ContentPage
 {
-	EmpresaService _empresaService;
-	public EmpresaCreatePage(EmpresaService empresaService)
+	IEmpresaService _empresaService;
+	public EmpresaCreatePage(IEmpresaService empresaService)
 	{
 		InitializeComponent();
 		_empresaService = empresaService;
@@ -29,6 +29,7 @@ public partial class EmpresaCreatePage : ContentPage
             empresa.emp_telefono = EntryTelefono.Text;
             empresa.emp_observaciones = EntryObservaciones.Text;
             empresa.emp_clasificacioncla_id = Int32.Parse(PickerClasificacion.SelectedItem.ToString());
+            empresa.emp_web = EntryWeb.Text;
             empresa.emp_latitud = double.Parse(EntryLatitud.Text);
             empresa.emp_longitud = double.Parse(EntryLongitud.Text);
             empresa.emp_fecha_creacion = DatePickerFechaCreacion.Date;

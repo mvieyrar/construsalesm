@@ -6,8 +6,8 @@ namespace ConstrusalesM.Pages;
 
 public partial class VendedorCreatePage : ContentPage
 {
-	VendedorService _vendedorService;
-	public VendedorCreatePage(VendedorService vendedorService)
+	IVendedorService _vendedorService;
+	public VendedorCreatePage(IVendedorService vendedorService)
 	{
 		InitializeComponent();
 		_vendedorService = vendedorService;
@@ -22,7 +22,8 @@ public partial class VendedorCreatePage : ContentPage
 			vendedor.ven_nombre = EntryNombre.Text;
 			vendedor.ven_paterno = EntryPaterno.Text;
 			vendedor.ven_materno = EntryMaterno.Text;
-			vendedor.ven_rol = PickerRol.SelectedItem.ToString();
+			vendedor.ven_sucursalsuc_id = Int32.Parse(PickerSucursal.SelectedItem.ToString());
+            vendedor.ven_rol = PickerRol.SelectedItem.ToString().Substring(0,1);
             vendedor.ven_clave_empleado = Int32.Parse(EntryEmpleado.Text);
 			vendedor.ven_clave_agente = EntryAgente.Text;
 			vendedor.ven_objetivo = double.Parse(EntryObjetivo.Text);

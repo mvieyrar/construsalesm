@@ -2,7 +2,7 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="ConstrusalesM.Pages.EmpresaDetailPage"
-             Title="EmpresaDetailPage">
+             Title="Empresa">
     <ScrollView>
         <VerticalStackLayout>
             <Image
@@ -126,6 +126,14 @@
                     <x:String>3</x:String>
                 </Picker.Items> 
             </Picker>
+
+            <Label Text="Web" />
+            <Entry
+            x:Name="EntryWeb"
+            Text="{Binding emp_web}"
+            IsReadOnly="True"
+            Placeholder="Web"
+            />
 
             <Label Text="Latitud" />
             <Entry

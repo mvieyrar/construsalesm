@@ -2,10 +2,10 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="ConstrusalesM.Pages.VendedorPage"
-             Title="VendedorPage"             
+             Title="Vendedor"             
              >
     <ScrollView>
-        <VerticalStackLayout>
+        <VerticalStackLayout Padding="30,0" Spacing="30">
             <Image
                 Source="construsales.png"
                 HeightRequest="185"
@@ -18,7 +18,7 @@
                 SemanticProperties.HeadingLevel="Level1" />
 
             <Label
-                Text="Vendedor"
+                Text="Agregar o seleccionar Vendedor"
                 Style="{StaticResource SubHeadline}"
                 SemanticProperties.HeadingLevel="Level2"
                 SemanticProperties.Description="Vendedor" />

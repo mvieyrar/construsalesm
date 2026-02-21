@@ -5,12 +5,13 @@ namespace ConstrusalesM.Pages;
 
 public partial class VendedorPage : ContentPage
 {
-	VendedorService _vendedorService;
+	IVendedorService _vendedorService;
 	
-	public VendedorPage(VendedorService vendedorService)
+	public VendedorPage()
 	{
 		InitializeComponent();
-		_vendedorService = vendedorService;
+		//_vendedorService = vendedorService;
+        _vendedorService = new VendedorServiceWS();
     }
 
 	protected override async void OnAppearing()

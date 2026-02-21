@@ -6,8 +6,8 @@ namespace ConstrusalesM.Pages;
 
 public partial class VendedorDetailPage : ContentPage
 {
-	private VendedorService _vendedorService;
-	public VendedorDetailPage(VendedorService vendedorService)
+	private IVendedorService _vendedorService;
+	public VendedorDetailPage(IVendedorService vendedorService)
 	{
 		InitializeComponent();
 		_vendedorService = vendedorService;

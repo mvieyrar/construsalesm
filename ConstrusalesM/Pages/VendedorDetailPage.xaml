@@ -2,7 +2,7 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="ConstrusalesM.Pages.VendedorDetailPage"
-             Title="VendedorDetailPage">
+             Title="Vendedor">
     <ScrollView>
         <VerticalStackLayout>
             <Image
@@ -52,14 +52,27 @@
             <Label Text="Materno" />
             <Entry x:Name="EntryMaterno" Text="{Binding ven_materno}" IsReadOnly="True"/>
 
+            <Label Text="Sucursal" />
+            <Picker
+            x:Name="PickerSucursal"
+            Title="Selecciona una sucursal"
+            SelectedItem="{Binding ven_sucursalsuc_id}"    >
+                <Picker.Items>
+                    <x:String>1</x:String>
+                    <x:String>2</x:String>
+                    <x:String>3</x:String>
+                    <x:String>4</x:String>
+                </Picker.Items>
+            </Picker>
+
             <Label Text="Rol" />
             <Picker
                 x:Name="PickerRol"
                 Title="Selecciona un rol"
                 SelectedItem="{Binding ven_rol}"    >
                 <Picker.Items>
-                    <x:String>Vendedor</x:String>
-                    <x:String>Supervisor</x:String>
+                    <x:String>V</x:String>
+                    <x:String>S</x:String>
                 </Picker.Items>
             </Picker>
 

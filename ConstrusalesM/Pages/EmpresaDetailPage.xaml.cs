@@ -5,8 +5,8 @@ namespace ConstrusalesM.Pages;
 
 public partial class EmpresaDetailPage : ContentPage
 {
-    private EmpresaService _empresaService;
-    public EmpresaDetailPage(EmpresaService empresaService)
+    private IEmpresaService _empresaService;
+    public EmpresaDetailPage(IEmpresaService empresaService)
 	{
 		InitializeComponent();
         _empresaService = empresaService;

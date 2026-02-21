@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ConstrusalesM.Pages.ContactoEditPage"
+             Title="Contacto">
+    <ScrollView>
+        <VerticalStackLayout>
+            <Image
+            Source="construsales.png"
+            HeightRequest="185"
+            Aspect="AspectFit"
+            SemanticProperties.Description="ConstruSales M" />
+
+            <Label
+            Text="ConstruSales"
+            Style="{StaticResource Headline}"
+            SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+            Text="Editar Contacto"
+            Style="{StaticResource SubHeadline}"
+            SemanticProperties.HeadingLevel="Level2"
+            SemanticProperties.Description="Contacto" />
+
+            <ActivityIndicator
+            x:Name="ActivityIndicatorControl"
+            IsRunning="False"
+            Color="DarkOrange"
+            IsVisible="True"
+            HorizontalOptions="Center"
+            VerticalOptions="Center" />
+            
+            <Label Text="Nombre" />
+            <Entry
+            x:Name="EntryNombre"
+            Text="{Binding con_nombre}"                
+            Placeholder="Nombre" />
+            
+            <Label Text="Paterno" />
+            <Entry
+            x:Name="EntryPaterno"
+            Text="{Binding con_paterno}"                
+            Placeholder="Paterno" />
+            
+             <Label Text="Materno" />
+            <Entry
+            x:Name="EntryMaterno"
+            Text="{Binding con_materno}"                
+            Placeholder="Materno" />
+            
+            <Label Text="Empresa" />
+            <Entry
+            x:Name="EntryEmpresa"
+            Text="{Binding con_empresa}"                
+            Placeholder="Empresa" />
+
+            <Label Text="Region" />
+            <Picker
+            x:Name="PickerRegion"
+            Title="Selecciona una región"
+            SelectedItem="{Binding con_region}">
+                <Picker.Items>
+                    <x:String>1</x:String>
+                    <x:String>2</x:String>
+                    <x:String>3</x:String>
+                    <x:String>4</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Red Social" />
+            <Entry
+            x:Name="EntryRed"
+            Text="{Binding con_red_social}"            
+            Placeholder="Red Social" />
+
+            <Label Text="Genero" />
+            <Picker
+            x:Name="PickerGenero"
+            Title="Selecciona una genero"
+            SelectedItem="{Binding con_genero}">
+            <Picker.Items>
+                    <x:String>H</x:String>
+                    <x:String>M</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Matutino" />
+            <Switch
+            x:Name="SwitchMatutino"
+            IsToggled="{Binding con_disponibilidad_matutino}"
+            />
+
+            <Label Text="Vespertino" />
+            <Switch
+            x:Name="SwitchVespertino"
+            IsToggled="{Binding con_disponibilidad_vespertino}"
+            />
+
+            <Label Text="Fecha" />
+            <DatePicker
+            x:Name="DatePickerFechaCreacion"
+            Date="{Binding con_fecha_creacion, Mode=TwoWay}"            
+            />
+
+            <Label Text="Peso" />
+            <Entry
+            x:Name="EntryPeso"
+            Placeholder="Peso"
+            Text="{Binding con_peso}"
+            Keyboard="Numeric"            
+            />
+
+            <Label Text="Comentario" />
+            <Entry
+            x:Name="EntryComentario"
+            Placeholder="Comentario"
+            Text="{Binding con_comentario}"            
+            />
+
+            <Label Text="Status" />
+            <Switch
+            x:Name="SwitchStatus"
+            IsToggled="{Binding con_estatus}"            
+            />
+
+            <Button
+            x:Name="ButtonGuardar"
+            Text="Guardar"
+            Clicked="ButtonGuardar_Clicked"
+            HorizontalOptions="Fill" />
+            
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

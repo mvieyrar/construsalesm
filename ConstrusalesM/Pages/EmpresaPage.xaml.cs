@@ -4,12 +4,12 @@ namespace ConstrusalesM.Pages;
 
 public partial class EmpresaPage : ContentPage
 {
-	EmpresaService _empresaService;
+	IEmpresaService _empresaService;
     public EmpresaPage()
     {
         InitializeComponent();
-        //_empresaService = new EmpresaService();
-        _empresaService = new EmpresaService(Path.Combine(FileSystem.AppDataDirectory, "construsales.db3"));
+        _empresaService = new EmpresaServiceWS();
+        //_empresaService = new EmpresaService(Path.Combine(FileSystem.AppDataDirectory, "construsales.db3"));
     }
 
     protected override async void OnAppearing()

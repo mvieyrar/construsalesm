@@ -4,12 +4,13 @@ namespace ConstrusalesM.Pages;
 
 public partial class ContactoPage : ContentPage
 {
-	ContactoService _contactoService;
-    public ContactoPage(ContactoService contactoService)
+	IContactoService _contactoService;
+	
+    public ContactoPage()
 	{
 		InitializeComponent();
-		//_contactoService = new ContactoService();
-		_contactoService = contactoService;
+		_contactoService = new ContactoServiceWS();
+		//_contactoService = new ContactoService(Path.Combine(FileSystem.AppDataDirectory, "construsales.db3"));
     }
 	protected override async void OnAppearing()
 	{
@@ -21,5 +22,18 @@ public partial class ContactoPage : ContentPage
 		ActivityIndicatorControl.IsRunning = false;
     }
 
+    private void ButtonNuevo_Clicked(object sender, EventArgs e)
+    {
+		Navigation.PushAsync(new ContactoCreatePage(_contactoService));
+    }
 
+	private void ContactoCollectionView_SelectionChanged(object sender, SelectionChangedEventArgs e)
+	{
+		var selectedContacto = e.CurrentSelection.FirstOrDefault() as Models.ContactoModel;
+		if (selectedContacto != null)
+		{
+			// Navegar a la página de detalles del contacto seleccionado
+			Navigation.PushAsync(new ContactoDetailPage(_contactoService) { BindingContext = selectedContacto });
+		}
+    }
 }

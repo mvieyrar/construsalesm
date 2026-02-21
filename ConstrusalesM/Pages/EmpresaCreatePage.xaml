@@ -2,7 +2,7 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="ConstrusalesM.Pages.EmpresaCreatePage"
-             Title="EmpresaCreatePage">
+             Title="Empresa">
     <ScrollView>
         <VerticalStackLayout>
             <Image
@@ -17,7 +17,7 @@
             SemanticProperties.HeadingLevel="Level1" />
 
             <Label
-            Text="Empresa"
+            Text="Agregar Empresa"
             Style="{StaticResource SubHeadline}"
             SemanticProperties.HeadingLevel="Level2"
             SemanticProperties.Description="Empresa" />
@@ -85,6 +85,12 @@
                     <x:String>3</x:String>
                 </Picker.Items>
             </Picker>
+
+            <Label Text="Web" />
+            <Entry
+            x:Name="EntryWeb"
+            Placeholder="Web"
+            />
 
             <Label Text="Latitud" />
             <Entry

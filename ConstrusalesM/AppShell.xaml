@@ -25,13 +25,13 @@
         Title="Empresa"
         ContentTemplate="{DataTemplate pages:EmpresaPage}" />
     </FlyoutItem>
-    <!--
+    
     <FlyoutItem Title="Contacto" FlyoutIcon="contacto.png">
         <ShellContent
-            Title="Contacto"
-            ContentTemplate="{DataTemplate pages:ContactoPage}" />
+        Title="Contacto"
+        ContentTemplate="{DataTemplate pages:ContactoPage}" />
     </FlyoutItem>
-    -->
+    
     <FlyoutItem Title="Noticias" FlyoutIcon="noticia.png">
         <ShellContent
         Title="Noticias"
